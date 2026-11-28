@@ -61,7 +61,6 @@
       "omniwm"
       "obsidian"
       "flclash"
-      "libreoffice"
     ];
   };
 }
