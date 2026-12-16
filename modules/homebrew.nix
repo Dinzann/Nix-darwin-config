@@ -49,6 +49,7 @@
       "zsh-autosuggestions"
       "zsh-completions"
       "zsh-syntax-highlighting"
+      "helix"
     ];
 
     casks = [
