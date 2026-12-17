@@ -50,7 +50,7 @@
       darwinConfigurations."Dinzann" = nix-darwin.lib.darwinSystem {
         modules = [
           configuration
-          ./modules/homebrew.nix
+          ./modules/homebrew/homebrew.nix
           ./modules/system-defaults.nix
         ];
       };
