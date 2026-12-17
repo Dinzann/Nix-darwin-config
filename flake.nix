@@ -29,6 +29,12 @@
 
           environment.systemPackages = [
             pkgs.nixfmt
+            pkgs.lua-language-server
+            pkgs.clang-tools
+            pkgs.nixd
+            pkgs.basedpyright
+            pkgs.ruff
+            pkgs.tinymist
           ];
 
           security.pam.services.sudo_local.touchIdAuth = true;

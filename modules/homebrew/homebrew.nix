@@ -1,8 +1,4 @@
 {
-  imports = [
-    ./lsp.nix
-  ];
-
   # Declaratively manage Homebrew via nix-darwin (packages stay on Brew).
   homebrew = {
     enable = true;
